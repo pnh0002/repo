@@ -1,0 +1,36 @@
+<hibernate-mapping>
+    <class name="com.tiendaconPojo.Pojo.modelos.Pedido" table="Pedido">
+        <meta attribute="class-description">
+            Clase que almacena información de clientes
+        </meta>
+
+        <id name="id_pedido" type="int" column="id_pedido">
+            <generator class="native"/>
+        </id>
+
+        <many-to-one name="id_cliente" class="com.tiendaconPojo.Pojo.modelos.Customer" column="id_cliente" not-null="true" />
+        <many-to-one name="id_producto" class="com.tiendaconPojo.Pojo.modelos.Producto" column="id_producto" not-null="true" />
+
+        <!--
+        <property name="id_cliente" type="int" column="id_cliente">
+
+        </property>
+
+        <property name="id_producto" type="int" column="id_producto">
+
+        </property>
+        -->
+        <property name="fecha" type="string" column="fecha">
+
+        </property>
+
+        <property name="cantidad" type="int" column="cantidad">
+
+        </property>
+
+        <property name="importe" type="double" column="importe">
+
+        </property>
+
+    </class>
+</hibernate-mapping>

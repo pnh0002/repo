@@ -1,0 +1,20 @@
+<hibernate-mapping>
+    <class name="com.tiendaconPojo.Pojo.modelos.Producto" table="Product">
+        <meta attribute="class-description">
+            Clase que almacena información de clientes
+        </meta>
+
+        <id name="id" type="int" column="id_producto">
+            <generator class="native"/>
+        </id>
+
+        <property name="nombre" type="string" column="nombre">
+
+        </property>
+
+
+        <property name="precio" type="double" column="precio">
+
+        </property>
+    </class>
+</hibernate-mapping>
